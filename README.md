@@ -12,7 +12,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gokul-v-164989328)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kit28.24bad047@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge)](mailto:kit28.24bad047@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-Download-blue?style=for-the-badge&logo=googledocs&logoColor=white)](https://drive.google.com/file/d/1qhDYydb8CX-9MUP5L8J3cCb-4WiOzoIF/view?usp=sharing)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=kit2824bad047-source&label=Profile+Views&color=0e75b6&style=flat)](https://github.com/kit2824bad047-source)
@@ -265,7 +265,7 @@ Uncomment after setting up the Platane/snk GitHub Action (it creates the "output
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gokul-v-164989328)
-[![Gmail](https://img.shields.io/badge/Gmail-Send%20a%20Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kit28.24bad047@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-Send%20a%20Mail-D14836?style=for-the-badge)](mailto:kit28.24bad047@gmail.com)
 
 </div>
 
