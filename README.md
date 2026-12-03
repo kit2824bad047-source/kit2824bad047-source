@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/main/banner (1).gif" width="100%" alt="Gokul V Banner"/>
+<img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/main/banner%20(1).gif" width="100%" alt="Gokul V Banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Building+the+Future+with+Code;AI+%26+Data+Science+Enthusiast;Full+Stack+Developer;Open+Source+Contributor" alt="Typing SVG" />
 
@@ -19,7 +19,7 @@
 ![Open To Work](https://img.shields.io/badge/Open%20To-Work-success?style=flat)
 ![CGPA](https://img.shields.io/badge/CGPA-8.44%2F10-blue?style=flat)
 ![Year](https://img.shields.io/badge/3rd%20Year-2024--2028-orange?style=flat)
-![Location](https://img.shields.io/badge/📍-Coimbatore%2C%20India-informational?style=flat)
+![Location](https://img.shields.io/badge/Location-Coimbatore%2C%20India-informational?style=flat)
 ![Internships](https://img.shields.io/badge/Internships-3%20Completed-success?style=flat)
 ![Problems Solved](https://img.shields.io/badge/DSA-300%2B%20Solved-brightgreen?style=flat)
 
@@ -31,7 +31,7 @@
 
 ```javascript
 const gokul = {
-  pronouns:      "he" | "him",
+  pronouns:      "he/him",
   location:      "Coimbatore, India",
   education:     "B.Tech AI & Data Science @ KIT - Kalaignarkarunanidhi Institute of Technology",
   year:          "3rd Year | CGPA: 8.44 / 10",
@@ -50,7 +50,7 @@ const gokul = {
 - 💼 **Completed internships** at **Cognifyz Technologies**, **Edufyi Tech Solutions**, and **Appin Technology**
 - 🧩 **300+ DSA problems solved**, participated in **85+ competitive programming contests**
 - 🌐 Practicing across **LeetCode, CodeChef, Codeforces & AtCoder**
-- 🏆 **Multiple hackathon wins** — see Achievements below
+- 🏆 **Multiple hackathon podium finishes** — see Achievements below
 - 📫 Reach me at **kit28.24bad047@gmail.com**
 
 ---
@@ -58,7 +58,7 @@ const gokul = {
 ## 🎓 Education
 
 | Degree                                        | Institution                                                    | Duration    | CGPA          |
-| ---------------------------------------------- | ---------------------------------------------------------------- | ----------- | ------------- |
+| --------------------------------------------- | -------------------------------------------------------------- | ----------- | ------------- |
 | B.Tech Artificial Intelligence & Data Science | KIT — Kalaignarkarunanidhi Institute of Technology, Coimbatore | 2024 – 2028 | **8.44 / 10** |
 
 **Coursework:** Data Structures & Algorithms · Database Management Systems · Operating Systems · Computer Networks · Object-Oriented Programming · Computer Architecture · Artificial Intelligence · Machine Learning
@@ -89,8 +89,6 @@ const gokul = {
 
 ## 🛠️ Tech Stack
 
-[#️-tech-stack](#️-tech-stack)
-
 ### ⚡ Languages
 
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
@@ -111,7 +109,7 @@ const gokul = {
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-### 🤖 AI / Machine Learning
+### 🤖 AI / Machine Learning & Data
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -132,9 +130,9 @@ const gokul = {
 
 ---
 
-## 💻 Competitive Programming Stats — Live
+## 💻 Competitive Programming Stats
 
-*Clean platform badges — click any of them to view live activity on that platform's own profile page.*
+*Click any badge to view live activity on that platform's profile page.*
 
 <div align="center">
 
@@ -147,17 +145,16 @@ const gokul = {
 
 **Overall:** 300+ DSA problems solved · Participated in 85+ competitive programming contests
 
-<div align="center">
+<!--
+Codolio badge: uncomment and replace the link once you have your profile URL.
+[![Codolio](https://img.shields.io/badge/Codolio-View%20Full%20CP%20Profile-6C5CE7?style=for-the-badge&logo=rocket&logoColor=white)](https://codolio.com/profile/YOUR_USERNAME)
+-->
 
-[![Codolio](https://img.shields.io/badge/Codolio-View%20Full%20CP%20Profile-6C5CE7?style=for-the-badge&logo=rocket&logoColor=white)](YOUR_CODOLIO_PROFILE_LINK)
-
-</div>
-
-### 🟡 LeetCode Live Card
+### 🟡 LeetCode
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/kit28ada047?theme=dark&font=Fira%20Code&ext=contest&border=0&radius=10)](https://leetcode.com/u/kit28ada047/)
 
-### 🔵 Codeforces Live Card & 🟤 CodeChef Rating
+### 🔵 Codeforces & 🟤 CodeChef
 
 <table>
 <tr>
@@ -168,13 +165,11 @@ const gokul = {
 </td>
 <td width="40%" align="center">
 
-<br/>
-
 [![CodeChef](https://cp-logo.vercel.app/codechef/kit28ada047?logo=true)](https://www.codechef.com/users/kit28ada047)
 
-<br/><br/>
+<br/>
 
-*Live rating badge — updates automatically as your CodeChef rating changes*
+*Live CodeChef rating badge*
 
 </td>
 </tr>
@@ -183,6 +178,8 @@ const gokul = {
 ---
 
 ## 🚀 Featured Projects
+
+<!-- Once pushed, turn each title into a link: ### [Title](repo-url) -->
 
 ### 🎓 Campus Placement and Recruitment Management System
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
@@ -205,18 +202,16 @@ const gokul = {
 - Built LSTM models for stock price prediction and trend analysis
 - Created data processing and visualization modules for financial insights
 
-> 🔗 Add your repo links for each project above once they're pushed to `kit2824bad047-source` — replace the project headers with `[Title](repo-url)` links.
-
 ---
 
 ## 🏆 Achievements & Certifications
 
-| Type                          | Details                                                                                                                                                  |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🥇 **Hackathons**              | 🏆 2nd Place — CLONE-X Hackathon · 🥇 1st Place — Web Wizards · 14th Place — CodeXtreme 24-Hour Hackathon (KIT) · Participant — IEEE CS SYP 24-Hour Full Stack Hackathon (KPR Institute) |
-| 📜 **Certifications**          | NPTEL — Java (Elite) · Cisco — Python Essentials 1 & 2, OS Basics, Cybersecurity · Coursera — Responsive Website Basics, AI Essentials · Infosys — Explore ML Using Python, Introduction to Python, Master Generative AI & AI Tools · Guvi — Introduction to Data Engineering & Big Data |
-| 🧩 **Competitive Programming** | 300+ DSA problems solved · 85+ contests participated across LeetCode, CodeChef, Codeforces & AtCoder                                                    |
-| 💼 **Internships**             | FullStack Development — Cognifyz Technologies · FullStack Development — Edufyi Tech Solutions · AI Intern — Appin Technology                            |
+| Type                          | Details                                                                                                                                                                                                                                                                                         |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 🏆 **Hackathons**              | 🥈 2nd Place — CLONE-X Hackathon · 🥇 1st Place — Web Wizards · 14th Place — CodeXtreme 24-Hour Hackathon (KIT) · Participant — IEEE CS SYP 24-Hour Full Stack Hackathon (KPR Institute)                                                                                                          |
+| 📜 **Certifications**          | NPTEL — Java (Elite) · Cisco — Python Essentials 1 & 2, OS Basics, Cybersecurity · Coursera — Responsive Website Basics, AI Essentials · Infosys — Explore ML Using Python, Introduction to Python, Master Generative AI & AI Tools · Guvi — Introduction to Data Engineering & Big Data        |
+| 🧩 **Competitive Programming** | 300+ DSA problems solved · 85+ contests participated across LeetCode, CodeChef, Codeforces & AtCoder                                                                                                                                                                                            |
+| 💼 **Internships**             | FullStack Development — Cognifyz Technologies · FullStack Development — Edufyi Tech Solutions · AI Intern — Appin Technology                                                                                                                                                                    |
 
 ---
 
@@ -233,13 +228,12 @@ const gokul = {
 
 ---
 
+<!--
 ## 🐍 Contribution Snake
+Uncomment after setting up the Platane/snk GitHub Action (it creates the "output" branch):
 
 ![Snake animation](https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake.svg)
-
-> ℹ️ Renders once you set up the [github-contribution-grid-snake](https://github.com/Platane/snk) GitHub Action on your `kit2824bad047-source/kit2824bad047-source` repo.
-
----
+-->
 
 ## 🏅 GitHub Trophies
 
@@ -253,13 +247,13 @@ const gokul = {
 
 ## 🎯 What I'm Working On
 
-| Area           | Focus                                                                     |
-| --------------- | -------------------------------------------------------------------------- |
-| 🔨 Building     | AI-powered & Full Stack (MERN) applications                                |
-| 📐 Learning     | System Design, Deep Learning & Data Analysis                               |
-| 🤖 Exploring    | Artificial Intelligence, Generative AI & Machine Learning                  |
-| 🌍 Contributing | Open Source projects & hackathons                                          |
-| 📈 Grinding     | Daily DSA & Competitive Programming                                        |
+| Area            | Focus                                                     |
+| --------------- | --------------------------------------------------------- |
+| 🔨 Building     | AI-powered & Full Stack (MERN) applications               |
+| 📐 Learning     | System Design, Deep Learning & Data Analysis              |
+| 🤖 Exploring    | Artificial Intelligence, Generative AI & Machine Learning |
+| 🌍 Contributing | Open Source projects & hackathons                         |
+| 📈 Grinding     | Daily DSA & Competitive Programming                       |
 
 ---
 
@@ -284,8 +278,6 @@ const gokul = {
 💡 *Let's build impactful software, solve challenging problems, and grow together.*
 
 *"The best way to predict the future is to build it with AI!"* 🚀
-
-**⭐ From [kit2824bad047-source](https://github.com/kit2824bad047-source)**
 
 <img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/main/banner.gif" width="100%" alt="Gokul V Banner"/>
 
