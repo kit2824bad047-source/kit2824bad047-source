@@ -51,11 +51,7 @@ Third-year **B.Tech Artificial Intelligence & Data Science** student at **KIT - 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake.svg">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake.svg" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
