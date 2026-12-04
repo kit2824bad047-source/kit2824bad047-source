@@ -18,10 +18,7 @@
 
 <img src="assets/about.svg" width="100%" alt="About Gokul V: third-year B.Tech AI & Data Science student at KIT, full-stack and machine learning developer, 300+ LeetCode, 670+ CodeChef and 1200+ Codolio problems, 145+ contests"/>
 
-## Tech stack
-
-<img src="assets/skills.svg" width="100%" alt="Skills: C, C++, Python, Java, JavaScript, SQL, React, Node, Express, Flask, TensorFlow, scikit-learn, Pandas, MongoDB, MySQL, Git"/>
-
+<img src="assets/skills-detail.svg" width="100%" alt="Skills: programming languages, web development, data and AI, databases and tools, computer science core"/>
 ## Featured projects
 
 <div align="center">
