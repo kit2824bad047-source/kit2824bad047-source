@@ -19,6 +19,7 @@ jobs:
           github_user_name: kit2824bad047-source
           outputs: |
             dist/github-snake.svg
+            dist/github-snake-purple.svg?color_snake=#d4533f&color_dots=#16161a,#3b0a4a,#6a1b9a,#b100b3,#d4533f&color_dot_border=#0b0b0c&dark_color_snake=#d4533f&dark_color_dots=#16161a,#3b0a4a,#6a1b9a,#b100b3,#d4533f&dark_color_dot_border=#0b0b0c
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
