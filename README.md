@@ -56,10 +56,11 @@
 <img src="assets/achievements.svg" width="100%" alt="Achievements: 2nd place CLONE-X Hackathon, 1st place Web Wizards, 14th place CodeExtreme 24-Hour Hackathon, participant in the 24-Hour Full-Stack Hackathon, competitive programming with max ratings 1482 on LeetCode and 1277 on CodeChef"/>
 
 ## GitHub activity
+<img src="assets/activity-head.svg" width="100%" alt="GitHub activity: contribution graph played back as a snake"/>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake.svg" width="100%" alt="Contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake-purple.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
