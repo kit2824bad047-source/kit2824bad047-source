@@ -33,7 +33,7 @@
 [![All repositories](https://img.shields.io/badge/GitHub-All_repositories-5B4638?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source?tab=repositories)
 
 </div>
-## Education & experience
+
 
 <img src="assets/experience.svg" width="100%" alt="Education and experience: B.Tech AI & Data Science at KIT (2024-2028), AI Intern at Appin Technology, FullStack Development Intern at Edufyi Tech Solutions and Cognifyz Technologies"/>
 
