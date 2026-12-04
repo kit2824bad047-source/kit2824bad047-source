@@ -14,10 +14,10 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-
 <img src="assets/about.svg" width="100%" alt="About Gokul V: third-year B.Tech AI & Data Science student at KIT, full-stack and machine learning developer, 300+ LeetCode, 670+ CodeChef and 1200+ Codolio problems, 145+ contests"/>
 
 <img src="assets/skills-detail.svg" width="100%" alt="Skills: programming languages, web development, data and AI, databases and tools, computer science core"/>
+
 <img src="assets/projects-head.svg" width="100%" alt="Projects: full-stack and machine learning projects, built end to end"/>
 
 <a href="https://github.com/kit2824bad047-source/placement-system"><img src="assets/project-01.svg" width="100%" alt="Project 01: Campus Placement & Recruitment System. React.js, Node.js, Express.js, MongoDB"/></a>
@@ -33,10 +33,7 @@
 
 </div>
 
-
 <img src="assets/experience.svg" width="100%" alt="Education and experience: B.Tech AI & Data Science at KIT (2024-2028), AI Intern at Appin Technology, FullStack Development Intern at Edufyi Tech Solutions and Cognifyz Technologies"/>
-
-
 
 <img src="assets/certifications.svg" width="100%" alt="Certifications: NPTEL, Cisco, Coursera, Infosys and Guvi, 11 certificates in total"/>
 
@@ -66,4 +63,15 @@
 
 </div>
 
+<img src="assets/contact-head.svg" width="100%" alt="Contact: full-stack developer, AI & Data Science student, Tiruppur, India. Open to internships and full-time roles"/>
+
+<p align="center">
+<a href="mailto:kit28.24bad047@gmail.com"><img src="assets/contact-email.svg" width="49%" alt="Email: kit28.24bad047@gmail.com"/></a>
+<a href="https://www.linkedin.com/in/gokul-v-164989328/"><img src="assets/contact-linkedin.svg" width="49%" alt="LinkedIn: linkedin.com/in/gokul-v-164989328"/></a>
+<a href="https://github.com/kit2824bad047-source"><img src="assets/contact-github.svg" width="49%" alt="GitHub: github.com/kit2824bad047-source"/></a>
+<a href="https://drive.google.com/file/d/1qhDYydb8CX-9MUP5L8J3cCb-4WiOzoIF/view?usp=sharing"><img src="assets/contact-resume.svg" width="49%" alt="Resume: view my resume (PDF)"/></a>
+</p>
+
 <img src="assets/footer.svg" width="100%" alt="Let's connect, collaborate and build something impactful."/>
+
+<p align="center"><sub>&copy; 2026 Gokul V. All rights reserved. | <a href="https://github.com/kit2824bad047-source">GitHub</a> | <a href="https://www.linkedin.com/in/gokul-v-164989328/">LinkedIn</a></sub></p>
