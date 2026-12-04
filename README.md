@@ -30,14 +30,9 @@
 <a href="https://github.com/kit2824bad047-source"><img src="assets/project-03.svg" width="32%" alt="AI Stock Price Forecasting"/></a>
 </div>
 
-## Experience
+## Education & experience
 
-| When | Role | Where | What I built |
-| --- | --- | --- | --- |
-| May - Jun 2026 | AI Intern | Appin Technology | LSTM/GRU stock price forecasting model, evaluated with MAE and RMSE |
-| Mar - Jun 2026 | Full-stack Development Intern | Edufyi Tech Solutions | Full-stack apps, API and database integration, testing and deployment |
-| Jan - Feb 2026 | Full-stack Development Intern | Cognifyz Technologies | Full-stack apps, databases and APIs, debugging and performance tuning |
-
+<img src="assets/experience.svg" width="100%" alt="Education and experience: B.Tech AI & Data Science at KIT (2024-2028), AI Intern at Appin Technology, FullStack Development Intern at Edufyi Tech Solutions and Cognifyz Technologies"/>
 ## Achievements
 
 - 1st place - Web Wizards (web development contest)
