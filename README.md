@@ -19,14 +19,20 @@
 <img src="assets/about.svg" width="100%" alt="About Gokul V: third-year B.Tech AI & Data Science student at KIT, full-stack and machine learning developer, 300+ LeetCode, 670+ CodeChef and 1200+ Codolio problems, 145+ contests"/>
 
 <img src="assets/skills-detail.svg" width="100%" alt="Skills: programming languages, web development, data and AI, databases and tools, computer science core"/>
-## Featured projects
+<img src="assets/projects-head.svg" width="100%" alt="Projects: full-stack and machine learning projects, built end to end"/>
+
+<a href="https://github.com/kit2824bad047-source/placement-system"><img src="assets/project-01.svg" width="100%" alt="Project 01: Campus Placement & Recruitment System. React.js, Node.js, Express.js, MongoDB"/></a>
+
+<a href="https://github.com/kit2824bad047-source"><img src="assets/project-02.svg" width="100%" alt="Project 02: AI Smart Nutrition Analyzer. Python, Flask, Scikit-learn, Pandas, MySQL"/></a>
+
+<a href="https://github.com/kit2824bad047-source"><img src="assets/project-03.svg" width="100%" alt="Project 03: AI Stock Price Forecasting. Python, TensorFlow, LSTM, Flask"/></a>
 
 <div align="center">
-<a href="https://github.com/kit2824bad047-source/placement-system"><img src="assets/project-01.svg" width="32%" alt="Campus Placement & Recruitment System"/></a>
-<a href="https://github.com/kit2824bad047-source"><img src="assets/project-02.svg" width="32%" alt="AI Smart Nutrition Analyzer"/></a>
-<a href="https://github.com/kit2824bad047-source"><img src="assets/project-03.svg" width="32%" alt="AI Stock Price Forecasting"/></a>
-</div>
 
+[![Placement System](https://img.shields.io/badge/GitHub-Placement_System-b100b3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source/placement-system)
+[![All repositories](https://img.shields.io/badge/GitHub-All_repositories-5B4638?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source?tab=repositories)
+
+</div>
 ## Education & experience
 
 <img src="assets/experience.svg" width="100%" alt="Education and experience: B.Tech AI & Data Science at KIT (2024-2028), AI Intern at Appin Technology, FullStack Development Intern at Edufyi Tech Solutions and Cognifyz Technologies"/>
