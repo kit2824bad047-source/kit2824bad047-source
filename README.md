@@ -56,12 +56,7 @@
 | **Infosys** | Generative AI & AI Tools | [![View](https://img.shields.io/badge/View_certificate-b100b3?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Rvr07Mtza66vQBLBY8upUkL4T2VrQ77Z/view?usp=sharing) |
 | **Guvi** | Data Engineering & Big Data | [![View](https://img.shields.io/badge/View_certificate-b100b3?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1EmLi9zPku3lqVsG-DZBaq4DSIe_8z70L/view?usp=sharing) |
 
-## Achievements
-
-- 1st place - Web Wizards (web development contest)
-- 2nd place - CLONE-X Hackathon
-- 14th place - CodeExtreme 24-Hour Hackathon, KIT
-- 145+ contests, 1200+ problems solved on Codolio; max rating 1482 on LeetCode and 1277 on CodeChef
+<img src="assets/achievements.svg" width="100%" alt="Achievements: 2nd place CLONE-X Hackathon, 1st place Web Wizards, 14th place CodeExtreme 24-Hour Hackathon, participant in the 24-Hour Full-Stack Hackathon, competitive programming with max ratings 1482 on LeetCode and 1277 on CodeChef"/>
 
 ## GitHub activity
 
