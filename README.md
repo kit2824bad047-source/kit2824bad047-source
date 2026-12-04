@@ -51,10 +51,11 @@ Third-year **B.Tech Artificial Intelligence & Data Science** student at **KIT - 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kit2824bad047-source&show_icons=true&hide_border=true&bg_color=0f0f11&title_color=b100b3&icon_color=d4533f&text_color=cfd8e0&ring_color=b100b3&border_radius=20" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kit2824bad047-source&layout=compact&hide_border=true&bg_color=0f0f11&title_color=b100b3&text_color=cfd8e0&border_radius=20" height="170" alt="Top languages"/>
-
-<img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake.svg" width="100%">
+</picture>
 
 </div>
 
