@@ -33,6 +33,27 @@
 ## Education & experience
 
 <img src="assets/experience.svg" width="100%" alt="Education and experience: B.Tech AI & Data Science at KIT (2024-2028), AI Intern at Appin Technology, FullStack Development Intern at Edufyi Tech Solutions and Cognifyz Technologies"/>
+
+## Certifications
+
+<img src="assets/certifications.svg" width="100%" alt="Certifications: NPTEL, Cisco, Coursera, Infosys and Guvi, 11 certificates in total"/>
+
+### View my certificates
+
+| Issuer | Certificate | Proof |
+| :--- | :--- | :---: |
+| **NPTEL** | Java (Elite) | [![View](https://img.shields.io/badge/View_certificate-b100b3?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1F4uSpRJ_805LnU4zvP8EOZn6oMW7pDc9/view?usp=sharing) |
+| **Cisco** | Python Essentials 1 | [![View](https://img.shields.io/badge/Open_folder-5B4638?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1EHQI64HvdNVahsoRyvB5GJGwbG9aNOQf?usp=sharing) |
+| **Cisco** | Python Essentials 2 | [![View](https://img.shields.io/badge/Open_folder-5B4638?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1EHQI64HvdNVahsoRyvB5GJGwbG9aNOQf?usp=sharing) |
+| **Cisco** | Operating Systems Basics | [![View](https://img.shields.io/badge/Open_folder-5B4638?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1EHQI64HvdNVahsoRyvB5GJGwbG9aNOQf?usp=sharing) |
+| **Cisco** | Cybersecurity | [![View](https://img.shields.io/badge/Open_folder-5B4638?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1EHQI64HvdNVahsoRyvB5GJGwbG9aNOQf?usp=sharing) |
+| **Coursera** | Responsive Website Basics | [![View](https://img.shields.io/badge/Open_folder-5B4638?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1drYZdjzwrZ6kFvixb9tH9XwKJeqMEN8J?usp=sharing) |
+| **Coursera** | AI Essentials | [![View](https://img.shields.io/badge/Open_folder-5B4638?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1drYZdjzwrZ6kFvixb9tH9XwKJeqMEN8J?usp=sharing) |
+| **Infosys** | Machine Learning Using Python | [![View](https://img.shields.io/badge/View_certificate-b100b3?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Js253MsP0v5PXsuOWngH-oCfy3gY8RgJ/view?usp=sharing) |
+| **Infosys** | Introduction to Python | [![View](https://img.shields.io/badge/View_certificate-b100b3?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1V9B0x3upfY1FZFDkU_jX6bkoQLQcqQOH/view?usp=sharing) |
+| **Infosys** | Generative AI & AI Tools | [![View](https://img.shields.io/badge/View_certificate-b100b3?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Rvr07Mtza66vQBLBY8upUkL4T2VrQ77Z/view?usp=sharing) |
+| **Guvi** | Data Engineering & Big Data | [![View](https://img.shields.io/badge/View_certificate-b100b3?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1EmLi9zPku3lqVsG-DZBaq4DSIe_8z70L/view?usp=sharing) |
+
 ## Achievements
 
 - 1st place - Web Wizards (web development contest)
