@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-label="Contact. Full-stack developer, AI and Data Science student, Tiruppur, India"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a2cff"/><stop offset=".5" stop-color="#b100b3"/><stop offset="1" stop-color="#d4533f"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#240a3c"/><stop offset=".6" stop-color="#b100b3"/><stop offset="1" stop-color="#d4533f"/></linearGradient>
+<radialGradient id="o" cx=".9" cy=".05" r=".9"><stop offset="0" stop-color="#b100b3" stop-opacity=".2"/><stop offset="1" stop-color="#b100b3" stop-opacity="0"/></radialGradient>
+<radialGradient id="b1"><stop offset="0" stop-color="#b100b3" stop-opacity=".26"/><stop offset="1" stop-color="#b100b3" stop-opacity="0"/></radialGradient><style>
+.rv{animation:rv 22s cubic-bezier(.2,.85,.2,1) infinite both}
+@keyframes rv{0%{opacity:0;transform:translateY(34px)}4%{opacity:1;transform:none}94%{opacity:1}100%{opacity:0}}
+.bd{stroke-dasharray:170 1200;animation:run 7s linear infinite}
+@keyframes run{to{stroke-dashoffset:-1370}}
+.fl{transform-box:fill-box;transform-origin:50% 50%;animation:fl 5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.ar{animation:ar 2.4s ease-in-out infinite}
+@keyframes ar{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
+.ping{transform-box:fill-box;transform-origin:50% 50%;animation:ping 2.2s ease-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+.ul{transform-box:fill-box;transform-origin:0 50%;animation:ul 22s ease infinite both}
+@keyframes ul{0%,6%{transform:scaleX(0)}14%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.gw{animation:gw 3s ease-in-out infinite}
+@keyframes gw{0%,100%{opacity:.5}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="1200" height="232" rx="28" fill="#0b0b0c"/><circle cx="1050" cy="90" r="250" fill="url(#b1)"><animate attributeName="cx" values="1050;880;1050" dur="14s" repeatCount="indefinite"/></circle><circle cx="120" cy="192" r="200" fill="url(#b1)"><animate attributeName="cy" values="192;92;192" dur="12s" repeatCount="indefinite"/></circle>
+<rect x=".5" y=".5" width="1199" height="231" rx="28" fill="none" stroke="#2a2d32"/>
+<g class="rv" style="animation-delay:0s"><text x="40" y="44" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="5" fill="#9097a0">LET'S TALK</text></g>
+<g class="rv" style="animation-delay:.2s"><text x="40" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="72" font-weight="900" fill="url(#g)">Contact</text><rect class="ul" x="40" y="134" width="120" height="4" rx="2" fill="url(#g)" style="animation-delay:.2s"/></g>
+<g class="rv" style="animation-delay:.5s"><text x="40" y="172" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" letter-spacing="2" fill="#9097a0">FULL-STACK DEVELOPER  |  AI &amp; DATA SCIENCE STUDENT  |  TIRUPPUR, INDIA</text></g>
+<g class="rv" style="animation-delay:.8s"><circle class="ping" cx="46" cy="205" r="5" fill="#3ddc84"/><circle cx="46" cy="205" r="5" fill="#3ddc84"/><text x="62" y="210" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#dbe4ec">Open to internships and full-time roles</text></g></svg>
