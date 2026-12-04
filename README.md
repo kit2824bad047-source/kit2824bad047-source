@@ -14,7 +14,6 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## About me
 
 <img src="assets/about.svg" width="100%" alt="About Gokul V: third-year B.Tech AI & Data Science student at KIT, full-stack and machine learning developer, 300+ LeetCode, 670+ CodeChef and 1200+ Codolio problems, 145+ contests"/>
 
@@ -37,7 +36,7 @@
 
 <img src="assets/experience.svg" width="100%" alt="Education and experience: B.Tech AI & Data Science at KIT (2024-2028), AI Intern at Appin Technology, FullStack Development Intern at Edufyi Tech Solutions and Cognifyz Technologies"/>
 
-## Certifications
+
 
 <img src="assets/certifications.svg" width="100%" alt="Certifications: NPTEL, Cisco, Coursera, Infosys and Guvi, 11 certificates in total"/>
 
