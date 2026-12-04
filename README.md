@@ -16,9 +16,7 @@
 
 ## About me
 
-Third-year **B.Tech Artificial Intelligence & Data Science** student at **KIT - Kalaignarkarunanidhi Institute of Technology, Coimbatore** (2024-2028). I build full-stack applications with React, Node.js and MongoDB, and AI/ML systems such as nutrition analysis and LSTM-based stock forecasting. Open to internships and full-time roles.
-
-<img src="assets/stats.svg" width="100%" alt="8.44 CGPA, 3 internships, 1200+ problems solved, 145+ contests"/>
+<img src="assets/about.svg" width="100%" alt="About Gokul V: third-year B.Tech AI & Data Science student at KIT, full-stack and machine learning developer, 300+ LeetCode, 670+ CodeChef and 1200+ Codolio problems, 145+ contests"/>
 
 ## Tech stack
 
