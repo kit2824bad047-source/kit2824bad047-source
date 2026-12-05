@@ -16,7 +16,7 @@
 
 <img src="assets/about.svg" width="100%" alt="About Gokul V: third-year B.Tech AI & Data Science student at KIT, full-stack and machine learning developer, 300+ LeetCode, 670+ CodeChef and 1200+ Codolio problems, 145+ contests"/>
 
-<img src="assets/skills-detail.svg" width="100%" alt="Skills: programming languages, web development, data and AI, databases and tools, computer science core"/>
+<img src="assets/skills-detail.svg" width="100%" alt="Skills: programming languages C, C++, Python, Java, JavaScript, SQL; web development HTML, CSS, React, Node, Express, Flask, REST APIs; data and AI Python, TensorFlow, LSTM/GRU, scikit-learn, Pandas, Power BI; databases and tools MySQL, MongoDB, Git; computer science core DSA, OOP, DBMS, OS, networks"/>
 
 <img src="assets/projects-head.svg" width="100%" alt="Projects: full-stack and machine learning projects, built end to end"/>
 
@@ -59,11 +59,11 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake-purple.svg" width="100%" alt="Contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/kit2824bad047-source/kit2824bad047-source/output/github-snake.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
-<img src="assets/contact-head.svg" width="100%" alt="Contact: full-stack developer, AI & Data Science student, Tiruppur, India. Open to internships and full-time roles"/>
+<img src="assets/contact-head.svg" width="100%" alt="Contact: full-stack developer, AI & Data Science student, Coimbatore, India. Open to internships and full-time roles"/>
 
 <p align="center">
 <a href="mailto:kit28.24bad047@gmail.com"><img src="assets/contact-email.svg" width="49%" alt="Email: kit28.24bad047@gmail.com"/></a>
