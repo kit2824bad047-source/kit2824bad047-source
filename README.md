@@ -24,11 +24,15 @@
 
 <a href="https://github.com/kit2824bad047-source"><img src="assets/project-02.svg" width="100%" alt="Project 02: AI Smart Nutrition Analyzer. Python, Flask, Scikit-learn, Pandas, MySQL"/></a>
 
-<a href="https://github.com/kit2824bad047-source"><img src="assets/project-03.svg" width="100%" alt="Project 03: AI Stock Price Forecasting. Python, TensorFlow, LSTM, Flask"/></a>
+<a href="https://github.com/kit2824bad047-source/FORMPULSE"><img src="assets/project-03.svg" width="100%" alt="Project 03: FormPulse, student information collection and response tracking system. React, Node.js, Express, MongoDB, Google Sheets API"/></a>
+
+<a href="https://github.com/kit2824bad047-source/Docusense-AI"><img src="assets/project-04.svg" width="100%" alt="Project 04: DocuSense AI, document question answering with source citations. React, FastAPI, ChromaDB, Gemini API, Docker"/></a>
 
 <div align="center">
 
 [![Placement System](https://img.shields.io/badge/GitHub-Placement_System-b100b3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source/placement-system)
+[![FormPulse](https://img.shields.io/badge/GitHub-FormPulse-b100b3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source/FORMPULSE)
+[![DocuSense AI](https://img.shields.io/badge/GitHub-DocuSense_AI-b100b3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source/Docusense-AI)
 [![All repositories](https://img.shields.io/badge/GitHub-All_repositories-5B4638?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kit2824bad047-source?tab=repositories)
 
 </div>
@@ -54,6 +58,7 @@
 | **Guvi** | Data Engineering & Big Data | [![View](https://img.shields.io/badge/View_certificate-b100b3?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1EmLi9zPku3lqVsG-DZBaq4DSIe_8z70L/view?usp=sharing) |
 
 <img src="assets/achievements.svg" width="100%" alt="Achievements: 2nd place CLONE-X Hackathon, 1st place Web Wizards, 14th place CodeExtreme 24-Hour Hackathon, participant in the 24-Hour Full-Stack Hackathon, competitive programming with max ratings 1482 on LeetCode and 1277 on CodeChef"/>
+
 <img src="assets/activity-head.svg" width="100%" alt="GitHub activity: contribution graph played back as a snake"/>
 
 <div align="center">
