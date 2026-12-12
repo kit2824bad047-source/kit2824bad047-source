@@ -24,7 +24,7 @@
 
 <a href="https://github.com/kit2824bad047-source"><img src="assets/project-02.svg" width="100%" alt="Project 02: AI Smart Nutrition Analyzer. Python, Flask, Scikit-learn, Pandas, MySQL"/></a>
 
-<a href="https://github.com/kit2824bad047-source/FORMPULSE"><img src="assets/project-03.svg" width="100%" alt="Project 03: FormPulse, student information collection and response tracking system. React, Node.js, Express, MongoDB, Google Sheets API"/></a>
+<a href="https://github.com/kit2824bad047-source/FORMPULSE"><img src="assets/project-formpulse.svg" width="100%" alt="Project 03: FormPulse, student information collection and response tracking system. React, Node.js, Express, MongoDB, Google Sheets API"/></a>
 
 <a href="https://github.com/kit2824bad047-source/Docusense-AI"><img src="assets/project-04.svg" width="100%" alt="Project 04: DocuSense AI, document question answering with source citations. React, FastAPI, ChromaDB, Gemini API, Docker"/></a>
 
